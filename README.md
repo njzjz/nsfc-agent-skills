@@ -8,7 +8,7 @@
 
 | 技能 | 主要用途 |
 | --- | --- |
-| [nsfc-write](./nsfc-write/SKILL.md) | 选题、摘要、立项依据、研究内容、方案、创新与研究基础的写作指南 |
+| [nsfc-write](./nsfc-write/SKILL.md) | 选题、摘要、立项依据、研究内容、方案、创新、研究基础，以及人才项目成果展示与答辩 PPT 指南 |
 | [nsfc-figure](./nsfc-figure/SKILL.md) | 生成可编辑的 Draw.io 概念图、技术路线图和研究基础图 |
 | [nsfc-literature](./nsfc-literature/SKILL.md) | 使用 OpenAlex 检索文献，并用 wenxian 生成引用 |
 | [nsfc-policy](./nsfc-policy/SKILL.md) | 2026 年度限项、AI 使用、申请代码和项目类型等政策速查 |
